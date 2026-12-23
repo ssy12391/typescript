@@ -1,5 +1,4 @@
 # encoding=utf-8
-# encoding=utf-8
 r"""# 包说明：python_tools —— 文档格式转换与文件归档工具集
 
 `python_tools` 是底层工具包：把交付中反复手做的
